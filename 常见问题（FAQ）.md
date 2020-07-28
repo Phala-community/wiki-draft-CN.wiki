@@ -90,5 +90,5 @@ curl -sL https://github.com/Phala-Network/phala-blockchain/releases/download/poc
 ![](https://lh4.googleusercontent.com/M02-triAdtXLsmMSzpqzw61jNKhov5r66TZrmiCYdJWz36vUGpf6AX3nONLRGATL_XHSzILVfoGyAINfVagL4ZI2MaayEG5hY4EDv74QCnQuAsx4hocqOYiJCG5FSX0_cDLGxno7)
 ### 9.打开虚拟机怎么重新跑全节点
 重新输入三行代码
-### 全节点是不是可以在win下面用vm虚拟机安装乌班图来跑
+### 10.全节点是不是可以在win下面用vm虚拟机安装乌班图来跑
 是的
