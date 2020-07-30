@@ -126,7 +126,7 @@
 
 ### 如何查看我的电脑是否支持SGX？ 
 
-我们为您整理了一个CPU清单 [https://shimo.im/sheets/3cTvckwKc3GDXWGC/](https://shimo.im/sheets/3cTvckwKc3GDXWGC/) ，如果您的设备使用的CPU在清单内，那么就可以参与此次活动。拿不准的可以问客服。 
+我们为您整理了一个 [CPU清单](https://github.com/Phala-community/Phala-wiki-draft-CN/wiki/%E6%94%AF%E6%8C%81-SGX-%E7%9A%84-CPU-%E5%88%97%E8%A1%A8)  ，如果您的设备使用的CPU在清单内，那么就可以参与此次活动。拿不准的可以问客服。 
 
 ### 怎么查看自己电脑的芯片？ 
 
