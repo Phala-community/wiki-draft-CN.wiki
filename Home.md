@@ -13,11 +13,8 @@
     <a href="https://twitter.com/PhalaNetwork">
         <img src="https://img.shields.io/twitter/follow/PhalaNetwork?label=Follow&style=social" /></a>
 
----
 
-## 什么是Phala？
-
-Phala是波卡隐私计算基础设施。Phala Network是波卡上的隐私计算平行链，基于类pow的经济激励模式，Phala释放无数CPU中隐私算力并运用于波卡平行链，进而服务于波卡上的Defi、数据服务等其他应用。基于Phala的应用pLibra和Web3 Analytics已经获得web3基金会grant。
+[Phala Network](phala.network) 是 [Polkadot](https://polkadot.network/) 上的隐私计算平行链，基于类 pow 的经济激励模式，Phala 释放无数 CPU 中隐私算力并运用于波卡平行链，进而服务于波卡上的Defi、数据服务等其他应用。基于 Phala 的应用 [pLibra](https://plibra.io/) 和 [Web3 Analytics](https://w3a.phala.network/) 已经获得 [web3 基金会 grant](https://web3.foundation/) 。2020年3月，Phala 成为首批加入 [Substrate Builders Program](https://www.substrate.io/builders-program) 的项目之一。
 
 我们希望把“隐私保护”的概念拓展成“机密保护”，隐私不仅指用户的交易隐私，更应该能保护智能合约中的任何机密数据不被泄漏。目前的智能合约技术，所有的数据都必须完全公开，而我们希望“机密智能合约”（Confidential Smart Contract）可以如同以太坊的图灵完备智能合约一样，可以进行通用的计算，但不必暴露机密数据。
 
