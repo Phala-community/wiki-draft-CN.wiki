@@ -44,21 +44,22 @@ TEE挖矿 <br>
 ### `传送门`
 [论坛](https://forum.phala.network/) <br>
 [公众号](https://mp.weixin.qq.com/s/w92n5qczoAvSt4AK2njZXg) <br>
-[币乎]()<br>
+[币乎](https://m.bihu.com/article/1529461838?i=27j8xl&c=1&s=1FvsTk)<br>
 [Bilibili](https://space.bilibili.com/518994760?from=search&seid=14275084505874299272) <br>
-[Twitter]() <br>
-[Medium]()<br>
-[Twitter]()<br>
-[Telegram]() <br>
-[Discord]()<br>
-[Youtube]() 
+[Twitter](https://twitter.com/PhalaNetwork) <br>
+[Medium](https://medium.com/phala-network)<br>
+[Telegram](https://t.me/phalanetwork) <br>
+[Discord](https://discord.gg/zzhfUjU)<br>
+[Youtube](https://www.youtube.com/channel/UCzm2tq2-1geDURldGCG6rpA/videos?view_as=subscriber) 
 
 ### `找到组织`
 
 #### 中国区
-[微信群](https://mp.weixin.qq.com/s/ovxxQ08-IXHI1vBic7TM_Q)<br>
-[长三角分舵]()<br>
-[川渝分舵]()<br>
+[主微信群](https://mp.weixin.qq.com/s/ovxxQ08-IXHI1vBic7TM_Q)<br>
+[长三角](https://mp.weixin.qq.com/s/_kmmILJotduLH9tklSuQSw)<br>
+[西北](https://mp.weixin.qq.com/s/oMq6-uGVYYG_dvJqQw1Dwg)<br>
+[华南](https://mp.weixin.qq.com/s/oMq6-uGVYYG_dvJqQw1Dwg)<br>
+[川渝](https://mp.weixin.qq.com/s/oMq6-uGVYYG_dvJqQw1Dwg)<br>
 
 #### 国际区
 [国际聊天室]() <br>
