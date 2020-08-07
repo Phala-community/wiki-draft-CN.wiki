@@ -1,3 +1,4 @@
+- [Home](https://github.com/Phala-community/Phala-wiki-draft-CN/wiki)
 - 学习
     - [技术](https://github.com/Phala-community/Phala-wiki-draft-CN/wiki/Phala-Network-%E2%80%94-Web3-%E6%97%B6%E4%BB%A3%E9%9A%90%E7%A7%81%E4%BF%9D%E6%8A%A4%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD)
     - [PHA](https://github.com/Phala-community/Phala-wiki-draft-CN/wiki/Phala-%E7%BD%91%E7%BB%9C%E4%BB%B7%E5%80%BC%E9%80%9A%E8%AF%81%EF%BC%9APHA)
