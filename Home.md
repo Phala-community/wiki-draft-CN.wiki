@@ -4,8 +4,6 @@
 
 </p>
 <p align="center">
-    <a href="https://twitter.com/PhalaNetwork">
-        <img src="https://img.shields.io/twitter/follow/PhalaNetwork?label=Follow&style=social" /></a>
     <a href="https://discord.gg/zzhfUjU">
         <img src="https://img.shields.io/discord/697726436211163147?label=Discord" /></a>
     <a href="https://t.me/phalanetwork">
