@@ -20,24 +20,37 @@
 
 <div align=center>
 
-### `进入Phala可信世界`
-[官网]() - 关于 Phala 的一切<br>
-[测试网]() - “罗夏”<br>
-[节点教程]() - 如何设置节点和守门人<br>
-[TEE挖矿]() - <br>
-[]() - <br>
-[守望者 - Phala Watchman Program]()<br>
+### `Phala可信世界`
+[官网]()<br>
+[PHA]()<br>
+[测试网]()<br>
+[节点教程]()<br>
+[TEE挖矿]()<br>
+[守望者]()<br>
 
 
 
 ### `档案室`
-[技术白皮书 - Whitepaper]()<br>
-[经济白皮书 - Token Economy Whitepaper]()<br>
-[团队介绍 - Team]()<br>
-[周报合集 - Updates]()<br>
-[视频合集 - Videos]()<br>
-[社区小教程合集 - Tutorials]()<br>
+[技术白皮书]()<br>
+[经济白皮书]()<br>
+[团队介绍]()<br>
+[周报合集]()<br>
+[视频合集]()<br>
+[社区小教程合集]()<br>
 
 ### `传送门`
 [论坛]()<br>
-[论坛]()<br>
+[公众号]()<br>
+[币乎]()<br>
+[Twitter]()<br>
+[Medium]()<br>
+[Twitter]()<br>
+[Telegram]()<br>
+[Discord]()<br>
+
+### `找到组织`
+[中国主群]()<br>
+[海外主群]()<br>
+[俄罗斯群]()<br>
+[意大利群]()<br>
+[孟加拉国群]()<br>
