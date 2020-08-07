@@ -56,7 +56,7 @@ TEE挖矿 <br>
 #### 中国区
 [主微信群](https://mp.weixin.qq.com/s/ovxxQ08-IXHI1vBic7TM_Q)<br>
 [长三角](https://mp.weixin.qq.com/s/_kmmILJotduLH9tklSuQSw)<br>
-[西北](https://mp.weixin.qq.com/s/oMq6-uGVYYG_dvJqQw1Dwg)<br>
+[华中](https://mp.weixin.qq.com/s/oMq6-uGVYYG_dvJqQw1Dwg)<br>
 [华南](https://mp.weixin.qq.com/s/oMq6-uGVYYG_dvJqQw1Dwg)<br>
 [川渝](https://mp.weixin.qq.com/s/oMq6-uGVYYG_dvJqQw1Dwg)<br>
 
