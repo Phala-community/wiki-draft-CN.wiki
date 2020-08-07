@@ -21,39 +21,47 @@
 <div align=center>
 
 ### `Phala可信世界`
-[官网](https://phala.network/)<br>
-[PHA 链接待补]()<br>
-[测试网](https://app.phala.network/#/staking)<br>
-[节点教程](https://wiki.phala.network/zh-cn/)<br>
-[TEE挖矿 链接待补]()<br>
-[守望者](https://github.com/users/Antoniaiaiaiaia/projects/3)<br>
-
+[官网](https://phala.network/) <br>
+PHA <br>
+[测试网](https://app.phala.network/#/staking) <br>
+[节点教程](https://wiki.phala.network/zh-cn/) <br>
+TEE挖矿 <br>
+[守望者](https://github.com/users/Antoniaiaiaiaia/projects/3) <br>
 
 
 ### `档案室`
-[技术白皮书]()<br>
-[经济白皮书]()<br>
-[团队介绍]()<br>
-[周报合集]()<br>
-[视频合集]()<br>
-[《Phala社区绿宝书》]()<br>
-[《Phala三分钟》]()<br>
+[技术白皮书](https://files.phala.network/phala-paper.pdf) <br>
+[经济白皮书](https://files.phala.network/phala-token-economics-en.pdf) <br>
+[团队介绍](https://mp.weixin.qq.com/s/33sFQgQJYdIyIi_pfA65vw) <br>
+[周报合集](http://mp.weixin.qq.com/mp/homepage?__biz=MzI5Mjg1Mjk1OQ==&hid=4&sn=d141d18d341c90f378d469f8afe2ddc0&scene=18#wechat_redirect)<br>
+[视频合集](https://space.bilibili.com/518994760?from=search&seid=14275084505874299272) <br>
+[SGX挖矿设备悬赏](https://github.com/Phala-community/Phala-wiki-draft-CN/wiki/SGX-%E6%B5%8B%E8%AF%95%EF%BC%88%E5%B9%BC%E5%84%BF%E5%9B%AD%E7%89%88%EF%BC%89) <br>
+[支持SGX的CPU一览](https://github.com/Phala-community/Phala-wiki-draft-CN/wiki/%E6%94%AF%E6%8C%81-SGX-%E7%9A%84-CPU-%E5%88%97%E8%A1%A8) <br>
+支持SGX的设备一览 <br>
+[Phala社区绿宝书](https://www.yuque.com/books/share/1a5b9218-eb25-4091-b71a-00d01de5511a?#) <br>
+[Phala三分钟](https://www.yuque.com/books/share/fca420ab-be9a-4eec-bb54-41e6847571f2?#)
 
 ### `传送门`
-[论坛]()<br>
-[公众号]()<br>
+[论坛](https://forum.phala.network/) <br>
+[公众号](https://mp.weixin.qq.com/s/w92n5qczoAvSt4AK2njZXg) <br>
 [币乎]()<br>
-[Bilibili](https://space.bilibili.com/518994760?from=search&seid=14275084505874299272)<br>
-[Twitter]()<br>
+[Bilibili](https://space.bilibili.com/518994760?from=search&seid=14275084505874299272) <br>
+[Twitter]() <br>
 [Medium]()<br>
 [Twitter]()<br>
-[Telegram]()<br>
+[Telegram]() <br>
 [Discord]()<br>
-[Youtube]()<br>
+[Youtube]() 
 
 ### `找到组织`
-[中国主群]()<br>
-[海外主群]()<br>
-[俄罗斯群]()<br>
-[意大利群]()<br>
-[孟加拉国群]()<br>
+
+#### 中国区
+[微信群](https://mp.weixin.qq.com/s/ovxxQ08-IXHI1vBic7TM_Q)<br>
+[长三角分舵]()<br>
+[川渝分舵]()<br>
+
+#### 国际区
+[国际聊天室]() <br>
+[俄罗斯]() <br>
+[意大利]() <br>
+[孟加拉国]() 
