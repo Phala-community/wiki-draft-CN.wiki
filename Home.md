@@ -21,12 +21,12 @@
 <div align=center>
 
 ### `Phala可信世界`
-[官网]()<br>
-[PHA]()<br>
-[测试网]()<br>
-[节点教程]()<br>
-[TEE挖矿]()<br>
-[守望者]()<br>
+[官网](https://phala.network/)<br>
+[PHA 链接待补]()<br>
+[测试网](https://app.phala.network/#/staking)<br>
+[节点教程](https://wiki.phala.network/zh-cn/)<br>
+[TEE挖矿 链接待补]()<br>
+[守望者](https://github.com/users/Antoniaiaiaiaia/projects/3)<br>
 
 
 
@@ -36,17 +36,20 @@
 [团队介绍]()<br>
 [周报合集]()<br>
 [视频合集]()<br>
-[社区小教程合集]()<br>
+[《Phala社区绿宝书》]()<br>
+[《Phala三分钟》]()<br>
 
 ### `传送门`
 [论坛]()<br>
 [公众号]()<br>
 [币乎]()<br>
+[Bilibili](https://space.bilibili.com/518994760?from=search&seid=14275084505874299272)<br>
 [Twitter]()<br>
 [Medium]()<br>
 [Twitter]()<br>
 [Telegram]()<br>
 [Discord]()<br>
+[Youtube]()<br>
 
 ### `找到组织`
 [中国主群]()<br>
