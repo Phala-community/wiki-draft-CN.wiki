@@ -1,42 +1,45 @@
-<div align=center>
-<img src="https://imgkr2.cn-bj.ufileos.com/447b473c-5da5-4c44-866e-dbce13c25968.png?UCloudPublicKey=TOKEN_8d8b72be-579a-4e83-bfd0-5f6ce1546f13&Signature=KIBRvmTYo8xw1NngqZIqXzgOZxY%253D&Expires=1596872193"/>
-</div>
-
-</p>
-<p align="center">
-    <a href="https://discord.gg/zzhfUjU">
-        <img src="https://img.shields.io/discord/697726436211163147?label=Discord" /></a>
-    <a href="https://t.me/phalanetwork">
-        <img src="https://img.shields.io/badge/Join-Telegram-blue" /></a>
-    <a href="https://mp.weixin.qq.com/s/ck-yyS1y6TVlkAmLgcaxBg">
-        <img src="https://img.shields.io/badge/Join-%E5%BE%AE%E4%BF%A1%E7%BE%A4-brightgreen" /></a>
-    <a href="https://twitter.com/PhalaNetwork">
-        <img src="https://img.shields.io/twitter/follow/PhalaNetwork?label=Follow&style=social" /></a>
-
 
 [Phala Network](phala.network) 是 [Polkadot](https://polkadot.network/) 上的隐私计算平行链，基于类 pow 的经济激励模式，Phala 释放无数 CPU 中隐私算力并运用于波卡平行链，进而服务于波卡上的Defi、数据服务等其他应用。基于 Phala 的应用 [pLibra](https://plibra.io/) 和 [Web3 Analytics](https://w3a.phala.network/) 已经获得 [web3 基金会 grant](https://web3.foundation/) 。2020年3月，Phala 成为首批加入 [Substrate Builders Program](https://www.substrate.io/builders-program) 的项目之一。
 
 我们希望把“隐私保护”的概念拓展成“机密保护”，隐私不仅指用户的交易隐私，更应该能保护智能合约中的任何机密数据不被泄漏。目前的智能合约技术，所有的数据都必须完全公开，而我们希望“机密智能合约”（Confidential Smart Contract）可以如同以太坊的图灵完备智能合约一样，可以进行通用的计算，但不必暴露机密数据。
 
-### 项目亮点
+- [背景]()
+- [什么是Phala?]()
+  - [技术革新:TEE+区块链]()
+      - [共识：NPoS]()
+      - [治理：匿名的流民主]()
+  - [产品创新:W3A]()
+      - [解决了什么问题？]()
+      - [如何解决的？]()
+      - [有哪些功能？]()
+- [为什么是Phala？]()
+  - [区块链保密技术对比]()
+  - [技术方案对比]()
+- [为什么是现在?]()
+  - [需求爆发]()
+  - [数据保密技术成熟]()
+- [商业模型]()
+  - [市场规模]()
+  - [收入：源于数据交易服务资源]()
+  - [启动策略：PHA的初始分配]()
+- [团队]()
+- [路线图]()
+- [资源汇总]()
 
-* **真正能够快速商用的机密数据计算协议**：通过TEE实现通用计算的机密保护；支持机密智能合约互操作，使Phala对数据应用的开发非常友好；通过跨链协议支持任何主流公链（联盟链）调用；Phala的技术方案是与复旦大学联合设计的
-* W3A：**让web2.0应用帮助用户保护隐私的数据产品**
-* 创新的Matrix挖矿设计，吸引TEE矿工和数据所有者加入；**公平的token分发策略**，80%的token将分发给社区
-* 团队拥有丰富的**互联网、区块链经验**，创始人尹航是BitcoinGold的创始人和首席开发
-* **Pokadot生态重要参与者**：Phala的第一个产品pLibra是最快拿到Web3基金会资助的Grant之一，Phala Network也是Parity首批Substrate Builders' Program的成员，尹航是Polkadot大使
+
 
 ## 背景
 
-数据是当今一切商业行为的基石。从互联网、金融到工业和农业，商业效率的提高、科技进步、产品体验的提升，都来自于对数据的炼金术。然而中心化机构对数据的使用必然带来滥用问题：Facebook隐私泄露、金融机构利用数据做出不正当交易，也让隐私保护成为科技行业的最重要伦理问题。
+数据是当今一切商业行为的基石。从互联网、金融到工业和农业，商业效率的提高、科技进步、产品体验的提升，都来自于对数据的炼金术。然而中心化机构对数据的使用必然带来滥用问题：Facebook 隐私泄露、金融机构利用数据做出不正当交易，也让隐私保护成为科技行业的最重要伦理问题。
 
-Web3.0信奉者开始尝试使用区块链和智能合约解决契约和计算的作恶问题，但是同样因为智能合约公开、透明的特性，导致了商业机密、个人隐私、博弈策略无法放心的进入区块链。这也给用户带来难题——他们必须在“去信任化”与“保留秘密”之间做出取舍。截止到2020年，我们认为这已经阻碍了区块链渗透率发展——区块链的大规模渗透还未发生，同时web3.0产品很难在产品体验和效率上超过web2.0产品。
+Web3.0 信奉者开始尝试使用区块链和智能合约解决契约和计算的作恶问题，但是同样因为智能合约公开、透明的特性，导致了商业机密、个人隐私、博弈策略无法放心的进入区块链。这也给用户带来难题——他们必须在“去信任化”与“保留秘密”之间做出取舍。截止到 2020 年，我们认为这已经阻碍了区块链渗透率发展——区块链的大规模渗透还未发生，同时 web3.0 产品很难在产品体验和效率上超过 web2.0 产品。
 
-区块链智能合约不可在保护秘密的前提下运行，这一问题与姚期智院士1982 年提出的“百万富翁”设想不约而同。解决这类问题，目前有两个主流方法：
+区块链智能合约不可在保护秘密的前提下运行，这一问题与姚期智院士 1982 年提出的“百万富翁”设想不约而同。解决这类问题，目前有两个主流方法：
+
 - 用纯密码学的方法来解决，如零知识证明和同态加密，但实际目前计算能力仍有很大制约；
 - 使用硬件设计实现一个硬件的可信第三方，通过接收来自多方的加密数据输入诚实的执行既定逻辑，输出正确结果
 
-Phala Network借由CPU的TEE（可信执行环境）实现了支持通用计算的区块链智能合约隐私化技术，从而解决了区块链无法支持高敏感度数据计算场景的问题。
+Phala Network 借由 CPU 的 TEE（可信执行环境）实现了支持通用计算的区块链智能合约隐私化技术，从而解决了区块链无法支持高敏感度数据计算场景的问题。
 
 
 
@@ -279,4 +282,12 @@ pLIBRA |  https://plibra.io | https://github.com/Phala-Network/phala-polka-apps|
 Telegram | https://t.me/phalanetwork|
 Twitter | https://twitter.com/PhalaNetwork |
 medium  |https://medium.com/phala-network|
+
+
+
+
+
+
+
+
 
