@@ -20,16 +20,16 @@
 
 <div align=center>
 
-### `Phala可信世界`
+### `💻Phala可信世界`
 [官网](https://phala.network/) <br>
-PHA <br>
+[PHA](https://github.com/Phala-community/Phala-wiki-draft-CN/wiki/Phala-%E7%BD%91%E7%BB%9C%E4%BB%B7%E5%80%BC%E9%80%9A%E8%AF%81%EF%BC%9APHA) <br>
 [测试网](https://app.phala.network/#/staking) <br>
 [节点教程](https://wiki.phala.network/zh-cn/) <br>
 TEE挖矿 <br>
 [守望者](https://github.com/users/Antoniaiaiaiaia/projects/3) <br>
 
 
-### `档案室`
+### `📗档案室`
 [技术白皮书](https://files.phala.network/phala-paper.pdf) <br>
 [经济白皮书](https://files.phala.network/phala-token-economics-en.pdf) <br>
 [团队介绍](https://mp.weixin.qq.com/s/33sFQgQJYdIyIi_pfA65vw) <br>
@@ -37,11 +37,11 @@ TEE挖矿 <br>
 [视频合集](https://space.bilibili.com/518994760?from=search&seid=14275084505874299272) <br>
 [SGX挖矿设备悬赏](https://github.com/Phala-community/Phala-wiki-draft-CN/wiki/SGX-%E6%B5%8B%E8%AF%95%EF%BC%88%E5%B9%BC%E5%84%BF%E5%9B%AD%E7%89%88%EF%BC%89) <br>
 [支持SGX的CPU一览](https://github.com/Phala-community/Phala-wiki-draft-CN/wiki/%E6%94%AF%E6%8C%81-SGX-%E7%9A%84-CPU-%E5%88%97%E8%A1%A8) <br>
-支持SGX的设备一览 <br>
+[支持SGX的设备一览](https://shimo.im/sheets/3D3vHyGCRgDGWHGg/) <br>
 [Phala社区绿宝书](https://www.yuque.com/books/share/1a5b9218-eb25-4091-b71a-00d01de5511a?#) <br>
 [Phala三分钟](https://www.yuque.com/books/share/fca420ab-be9a-4eec-bb54-41e6847571f2?#)
 
-### `传送门`
+### `🎴传送门`
 [论坛](https://forum.phala.network/) <br>
 [公众号](https://mp.weixin.qq.com/s/w92n5qczoAvSt4AK2njZXg) <br>
 [币乎](https://m.bihu.com/article/1529461838?i=27j8xl&c=1&s=1FvsTk)<br>
@@ -52,7 +52,7 @@ TEE挖矿 <br>
 [Discord](https://discord.gg/zzhfUjU)<br>
 [Youtube](https://www.youtube.com/channel/UCzm2tq2-1geDURldGCG6rpA/videos?view_as=subscriber) 
 
-### `找到组织`
+### `🙋‍♀️🙋‍♂️找到组织`
 
 #### 中国区
 [主微信群](https://mp.weixin.qq.com/s/ovxxQ08-IXHI1vBic7TM_Q)<br>
@@ -62,7 +62,7 @@ TEE挖矿 <br>
 [川渝](https://mp.weixin.qq.com/s/oMq6-uGVYYG_dvJqQw1Dwg)<br>
 
 #### 国际区
-[国际聊天室]() <br>
-[俄罗斯]() <br>
-[意大利]() <br>
-[孟加拉国]() 
+[国际聊天室](https://t.me/phalanetwork) <br>
+[俄罗斯](https://t.me/PhalaRussian) <br>
+[意大利](https://t.me/phalaitalia) <br>
+[孟加拉国](https://t.me/phalabangladesh) <br>
