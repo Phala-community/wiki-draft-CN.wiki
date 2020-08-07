@@ -8,7 +8,7 @@
     - [词典](https://github.com/Phala-community/Phala-wiki-draft-CN/wiki/Phala-%E8%AF%8D%E5%85%B8)
 - 产品
     - 测试网
-    - W3A
+    - [W3A](https://github.com/Phala-community/Phala-wiki-draft-CN/wiki/Web3-Analytics-%E2%80%94-%E9%A2%A0%E8%A6%86%E5%88%86%E6%9E%90%E8%8C%83%E5%BC%8F)
 - 开发者文档
 - 社区
     - [常用链接](https://github.com/Phala-community/Phala-wiki-draft-CN/wiki/%E5%B8%B8%E7%94%A8%E9%93%BE%E6%8E%A5)
