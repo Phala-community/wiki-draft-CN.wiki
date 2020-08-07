@@ -1,6 +1,5 @@
 - 学习
-    - [概览](https://github.com/Phala-community/Phala-wiki-draft-CN/wiki/Phala-Network-%E2%80%94-Web3-%E6%97%B6%E4%BB%A3%E9%9A%90%E7%A7%81%E4%BF%9D%E6%8A%A4%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD)
-    - 技术
+    - [技术](https://github.com/Phala-community/Phala-wiki-draft-CN/wiki/Phala-Network-%E2%80%94-Web3-%E6%97%B6%E4%BB%A3%E9%9A%90%E7%A7%81%E4%BF%9D%E6%8A%A4%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD)
     - PHA
     - [建设者](https://github.com/Phala-community/Phala-wiki-draft-CN/wiki/Phala-%E7%BD%91%E7%BB%9C%E5%BB%BA%E8%AE%BE%E8%80%85)
     - [项目进展](https://github.com/Phala-community/Phala-wiki-draft-CN/wiki/%E9%A1%B9%E7%9B%AE%E5%8A%A8%E6%80%81%EF%BC%88%E5%91%A8%E6%8A%A5%E6%B1%87%E6%80%BB%EF%BC%89)
