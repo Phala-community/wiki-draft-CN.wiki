@@ -3,7 +3,7 @@
     - [PHA](https://github.com/Phala-community/Phala-wiki-draft-CN/wiki/Phala-%E7%BD%91%E7%BB%9C%E4%BB%B7%E5%80%BC%E9%80%9A%E8%AF%81%EF%BC%9APHA)
     - [建设者](https://github.com/Phala-community/Phala-wiki-draft-CN/wiki/Phala-%E7%BD%91%E7%BB%9C%E5%BB%BA%E8%AE%BE%E8%80%85)
     - [项目进展](https://github.com/Phala-community/Phala-wiki-draft-CN/wiki/%E9%A1%B9%E7%9B%AE%E5%8A%A8%E6%80%81%EF%BC%88%E5%91%A8%E6%8A%A5%E6%B1%87%E6%80%BB%EF%BC%89)
-    - FAQ
+    - [FAQ](https://github.com/Phala-community/Phala-wiki-draft-CN/wiki/FAQ)
     - [词典](https://github.com/Phala-community/Phala-wiki-draft-CN/wiki/Phala-%E8%AF%8D%E5%85%B8)
 - 产品
     - 测试网
